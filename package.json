@@ -1,0 +1,13 @@
+{
+  "name": "21-backendcrudfood",
+  "version": "1.0.0",
+  "description": "backend del proyecto crudfood",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\""
+  },
+  "keywords": ["rutas","controlador","8D mongoDB","middlewares"],
+  "author": "Naim Federico Paz",
+  "license": "ISC",
+  "type": "module"
+}
